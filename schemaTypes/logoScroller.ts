@@ -27,6 +27,12 @@ export const logoScroller = defineType({
       type: 'string',
     }),
     defineField({
+      name: 'showLogoTitles',
+      title: 'Show Logo Titles',
+      type: 'boolean',
+      initialValue: true,
+    }),
+    defineField({
       name: 'logos',
       title: 'Logos',
       type: 'array',
